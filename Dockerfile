@@ -7,5 +7,4 @@ FROM php:8.6.1-fpm-alpine3.25
 RUN apk add --no-cache oniguruma && \
     apk add --no-cache --virtual .build-deps oniguruma-dev && \
     docker-php-ext-install mbstring mysqli && \
-    docker-php-ext-enable mysqli && \
     apk del .build-deps
